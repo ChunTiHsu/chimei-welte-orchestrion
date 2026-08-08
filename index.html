@@ -410,7 +410,7 @@
 
     <!-- ===== 上半部：管風琴展示區（左右直排管＋中央扇形排管） ===== -->
     <div class="organ-section" id="organ" role="button" tabindex="0" aria-label="播放管風琴音效">
-      <span class="section-label">管風琴 PIPE ORGAN</span>
+      <span class="section-label">上層｜管風琴</span>
 
       <div class="pipe-panel side">
         <div class="pipe"></div><div class="pipe"></div><div class="pipe"></div><div class="pipe"></div><div class="pipe"></div>
@@ -426,7 +426,6 @@
         <div class="pipe"></div><div class="pipe"></div><div class="pipe"></div><div class="pipe"></div><div class="pipe"></div>
       </div>
     </div>
-    <div class="caption organ-caption">點我聽管風琴的聲音</div>
 
     <!-- ===== 中段：三個小櫥窗 ===== -->
     <div class="windows">
@@ -437,7 +436,7 @@
         <div class="drum" id="drum" role="button" tabindex="0" aria-label="播放大鼓音效">
           <span class="dot"></span>
         </div>
-        <div class="caption">點我聽大鼓的聲音</div>
+        <div class="caption">大鼓</div>
       </div>
 
       <!-- 中間櫥窗：打孔紙捲（核心） -->
@@ -485,13 +484,13 @@
    音效設定區
    ---------------------------------------------------------
    ★ 如何替換音檔：
-   1. 在網頁同一層目錄下建立一個 "audio" 資料夾
-   2. 將你的音檔（建議 mp3 或 ogg 格式）分別命名並放入：
-        audio/organ.mp3     → 管風琴音效
-        audio/drum.mp3      → 大鼓音效
-        audio/triangle.mp3  → 三角鐵音效
-        audio/cymbal.mp3    → 銅鈸音效
-   3. 確認檔名與下方路徑一致即可，不需修改其他程式碼。
+   1. 在網頁同一層目錄下存放音檔
+   2. 音檔命名：
+        organ.mp3     → 管風琴音效
+        drum.mp3      → 大鼓音效
+        triangle.mp3  → 三角鐵音效
+        cymbal.mp3    → 銅鈸音效
+   3. 確認檔名與下方路徑一致即可。
    ========================================================= */
 const soundPaths = {
   organ:    './organ.mp3',
